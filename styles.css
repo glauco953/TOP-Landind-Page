@@ -1,0 +1,159 @@
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  padding: 0;
+  font-weight: inherit;
+  font-size: inherit;
+}
+body {
+  margin: 0;
+  font-family: "Roboto", sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+section {
+  padding: 75px 50px 75px 50px;
+}
+:link {
+  color: white;
+  text-decoration: none;
+}
+
+.right-links {
+  display: flex;
+  gap: 15px;
+}
+
+.logo {
+  color: #f9faf8;
+  font-size: 24px;
+  font-weight: bolder;
+}
+
+.header {
+  background-color: #1f2937;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 50px 0 50px;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  background-color: #1f2937;
+}
+
+.hero-left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex: 1 1 0;
+  width: 50%;
+  gap: 5px;
+}
+
+.image-placeholder {
+  background-color: #888888;
+  height: 150px;
+  width: 300px;
+  text-align: center;
+  align-content: center;
+  color: white;
+}
+
+.hero-title {
+  font-size: 48px;
+  color: #f9faf8;
+  font-weight: 900;
+  margin: 0;
+}
+
+.hero-subtitle {
+  font-size: 18px;
+  color: #e5e7eb;
+}
+
+.blue-button {
+  background-color: #3882f6;
+  color: white;
+  padding: 4px 7px;
+  border-style: solid;
+  border-radius: 5px;
+}
+
+.content {
+  padding-top: 25px;
+}
+.content-title {
+  font-size: 36px;
+  text-align: center;
+  color: #1f2937;
+  font-weight: 900;
+}
+.cards {
+  padding: 30px 0 30px 0;
+  display: flex;
+  padding: 0px 100px;
+  text-align: center;
+  justify-content: center;
+  gap: 25px;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card div {
+  border-style: solid;
+  border-radius: 5px;
+  border-color: #3882f6;
+  border-width: 1px;
+  height: 150px;
+  width: 150px;
+}
+
+.lower-content {
+  background-color: #e5e7eb;
+  padding-right: 150px;
+  padding-left: 150px;
+}
+
+.testimonial {
+  font-size: 36px;
+  color: #1f2937;
+  text-align: center;
+}
+
+.author {
+  text-align: right;
+}
+
+.cta {
+  color: #e5e7eb;
+}
+
+.cta-box {
+  margin: auto;
+  padding: 25px 50px;
+  background-color: #3882f6;
+  display: flex;
+  justify-content: space-between;
+}
+.footer-button {
+  border-style: solid;
+  border-color: white;
+}
+
+.footer {
+  background-color: #1f2937;
+  text-align: center;
+  color: #e5e7eb;
+  padding: 20px;
+}
